@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="icon" type="image/png" href="https://musman-uk.github.io/the-poets-octavo/assets/images/favicon.png">
+  <link rel="icon" type="image/png" href="https://musman-uk.github.io/the-poets-codex/assets/images/favicon.png">
 
   <title>Preface</title>
 
@@ -218,6 +218,48 @@
       .back-button:hover {
         background: #e8c98a;
         color: #3a2a18;
+      }
+    }
+
+    @media (orientation: landscape) and (max-height: 600px) {
+      .codex-frame,
+      .codex-frame * {
+        box-sizing: border-box;
+      }
+
+      .codex-frame {
+        width: min(660px, 94vw);
+        max-width: 660px;
+        height: 94vh;
+        padding: 0.9rem 1.6rem;
+      }
+
+      .codex-frame h2 {
+        margin-top: 0.15rem;
+        margin-bottom: 0.4rem;
+        font-size: 1.3rem;
+      }
+
+      .preface-text {
+        margin-top: 0.25rem;
+        font-size: 0.96rem;
+        line-height: 1.48;
+      }
+
+      .signature {
+        margin-top: 0.3rem;
+        margin-bottom: 0.4rem;
+      }
+
+      .back-button {
+        margin-top: 0.35rem;
+        margin-bottom: 0.25rem;
+        padding: 0.35rem 1.3rem;
+        font-size: 0.95rem;
+      }
+
+      .license {
+        margin-bottom: 0;
       }
     }
   </style>

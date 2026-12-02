@@ -198,6 +198,40 @@
         color: #3a2a18;
       }
     }
+
+    @media (orientation: landscape) and (max-height: 600px) {
+      .cover-frame,
+      .cover-frame * {
+        box-sizing: border-box;
+      }
+
+      .cover-frame {
+        width: min(460px, 88vw);
+        max-width: 460px;
+        height: min(360px, 92vh);
+        padding: 1.25rem 1.75rem;
+        gap: 1.5rem;
+      }
+
+      .gold-title {
+        font-size: clamp(1.6rem, 6.5vh, 2.1rem);
+        margin-top: 0;
+      }
+
+      .footer {
+        padding-right: 1.2rem;
+      }
+
+      .footer::before {
+        width: 135px;
+        height: 20px;
+      }
+
+      .open-button {
+        padding: 0.45rem 1.3rem;
+        font-size: 1rem;
+      }
+    }
   </style>
 </head>
 <body>

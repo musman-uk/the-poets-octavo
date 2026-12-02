@@ -207,6 +207,49 @@
         color: #3a2a18;
       }
     }
+
+    @media (orientation: landscape) and (max-height: 600px) {
+      .codex-frame,
+      .codex-frame * {
+        box-sizing: border-box;
+      }
+
+      .codex-frame {
+        width: min(680px, 94vw);
+        max-width: 680px;
+        height: 94vh;
+        padding: 0.9rem 1.6rem;
+      }
+
+      .poet-title {
+        margin-top: 0.15rem;
+        margin-bottom: 0.4rem;
+        font-size: 1.3rem;
+      }
+
+      .poet-section {
+        margin-top: 0.25rem;
+        font-size: 0.96rem;
+        line-height: 1.48;
+      }
+
+      .poet-section h4 {
+        margin-top: 0.8rem;
+        margin-bottom: 0.45rem;
+        font-size: 1.1rem;
+      }
+
+      .source-note {
+        margin-bottom: 1.8rem;
+      }
+
+      .back-button {
+        margin-top: 0.45rem;
+        margin-bottom: 0.2rem;
+        padding: 0.35rem 1.3rem;
+        font-size: 0.95rem;
+      }
+    }
   </style>
 
   <script>
