@@ -251,6 +251,48 @@
         color: #3a2a18;
       }
     }
+
+    @media (orientation: landscape) and (max-height: 600px) {
+      .codex-frame,
+      .codex-frame * {
+        box-sizing: border-box;
+      }
+
+      .codex-frame {
+        width: min(640px, 94vw);
+        max-width: 640px;
+        height: 94vh;
+        padding: 0.9rem 1.5rem;
+      }
+
+      .codex-frame h2 {
+        margin-top: 0.2rem;
+        margin-bottom: 0.4rem;
+        font-size: 1.3rem;
+      }
+
+      .contents-section {
+        margin-top: 0.25rem;
+      }
+
+      .contents-section h3 {
+        margin-top: 0.8em;
+        margin-bottom: 0.7rem;
+        font-size: 1rem;
+      }
+
+      .contents-section li {
+        margin-bottom: 0.45rem;
+        padding-bottom: 0.25rem;
+      }
+
+      .close-button {
+        margin-top: 0.5rem;
+        margin-bottom: 0.2rem;
+        padding: 0.35rem 1.3rem;
+        font-size: 0.95rem;
+      }
+    }
   </style>
 
   <script>
