@@ -36,6 +36,8 @@ A simplified view of how the website is being developed:
 
 ## Status
 
+Release Date: 27/03/2026
+
 Version `1.0.0` – Published  
 
 ---
